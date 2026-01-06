@@ -21,4 +21,4 @@ Built using a modular Python architecture:
 1. Clone the repo: `git clone https://github.com/YOUR_USERNAME/VisionPath-Pro.git`
 2. Install dependencies: `pip install -r requirements.txt`
 3. Setup `.env` with your `GOOGLE_API_KEY`.
-4. Run: `streamlit run app.py`
+4. Run: `python3 -m streamlit run app.py`
